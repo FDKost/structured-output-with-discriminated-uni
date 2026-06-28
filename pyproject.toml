@@ -1,0 +1,17 @@
+[project]
+name = "log-parser-cli"
+version = "0.1.0"
+description = "CLI tool to parse HTTP logs into structured events using LLMs."
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2",
+    "langchain-core",
+    "langchain-openai",
+    "langchain-ollama",
+    "python-dotenv",
+    "typer",
+    "rich",
+]
+
+[project.scripts]
+log-parser = "main:app"
